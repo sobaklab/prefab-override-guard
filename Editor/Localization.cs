@@ -186,11 +186,25 @@ namespace SobakLab.PrefabOverrideGuard
             {
                 var lang = Chosen;
                 SelectLanguage(ref lang);
-                return lang == UiLanguage.Auto ? FromEditorLocale(EditorPrefs.GetString(EditorLocaleKey, "")) : lang;
+                return lang == UiLanguage.Auto ? FromEditorLocale(EditorLocale()) : lang;
             }
         }
 
         static partial void SelectLanguage(ref UiLanguage language);
+
+        static string editorLocale;
+        static double editorLocaleReadAt = double.MinValue;
+
+        static string EditorLocale()
+        {
+            var now = EditorApplication.timeSinceStartup;
+            if (editorLocale == null || now - editorLocaleReadAt > 1.0)
+            {
+                editorLocale = EditorPrefs.GetString(EditorLocaleKey, "");
+                editorLocaleReadAt = now;
+            }
+            return editorLocale;
+        }
 
         // The editor stores its language as a SystemLanguage name; anything unknown falls back to English.
         internal static UiLanguage FromEditorLocale(string locale)

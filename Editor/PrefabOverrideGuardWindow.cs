@@ -6,9 +6,9 @@ using UnityEngine;
 
 namespace SobakLab.PrefabOverrideGuard
 {
-    public sealed class PrefabOverrideGuardWindow : EditorWindow
+    internal sealed class PrefabOverrideGuardWindow : EditorWindow
     {
-        const string Title = "Prefab Override Guard";
+        const string Title = Product.Name;
         const string RepoUrl = "https://github.com/sobaklab/prefab-override-guard";
 
         [MenuItem("Tools/Prefab Override Guard")]

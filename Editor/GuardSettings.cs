@@ -5,8 +5,9 @@ using UnityEngine;
 
 namespace SobakLab.PrefabOverrideGuard
 {
+    // Project-wide settings, stored as JSON under ProjectSettings/ so they can be committed and shared.
     [Serializable]
-    public sealed partial class GuardSettings
+    internal sealed partial class GuardSettings
     {
         public const string DefaultPath = "ProjectSettings/Packages/com.sobaklab.prefab-override-guard/Settings.json";
         public const float DefaultTolerance = 0.0001f, MaxTolerance = 0.01f;
@@ -77,7 +78,7 @@ namespace SobakLab.PrefabOverrideGuard
                 catch (Exception e) when (e is IOException || e is UnauthorizedAccessException)
                 {
                     if (attempt == 0 && TryMakeEditable(path)) continue;
-                    Debug.LogWarning($"Prefab Override Guard: could not save settings to {path}. Is the file read-only or locked by version control?");
+                    Debug.LogWarning($"{Product.Name}: could not save settings to {path}. Is the file read-only or locked by version control?");
                     return false;
                 }
             }

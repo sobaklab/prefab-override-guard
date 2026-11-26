@@ -9,7 +9,7 @@ using UnityEngine.SceneManagement;
 
 namespace SobakLab.PrefabOverrideGuard
 {
-    public sealed class CleanupReport
+    internal sealed class CleanupReport
     {
         // Only files with at least one redundant override.
         public readonly List<(string path, int count)> Files = new List<(string path, int count)>();
@@ -20,12 +20,13 @@ namespace SobakLab.PrefabOverrideGuard
 
     // Cancelled: the user cancelled a prompt or the scan. Unsaved: open scenes or prefabs have unsaved changes.
     // PlayMode: the editor is in (or entering) Play Mode. Nothing is written in any of these cases.
-    public enum CleanupResult { Cancelled, Unsaved, PlayMode, NothingFound, Cleaned }
+    internal enum CleanupResult { Cancelled, Unsaved, PlayMode, NothingFound, Cleaned }
 
-    // Removes root Transform/RectTransform overrides that equal their source from prefabs and scenes under Assets/.
-    public static partial class RedundantOverrideCleaner
+    // The cleanup command: removes overrides whose value equals the source prefab from every prefab and scene
+    // under Assets/, through OverrideReverter.RevertRedundant.
+    internal static partial class RedundantOverrideCleaner
     {
-        const string Title = "Prefab Override Guard";
+        const string Title = Product.Name;
 
         internal const string UnsavedMessage = "Save open scenes and prefabs before cleaning up.";
         internal const string PlayModeMessage = "Exit Play Mode before cleaning up.";
@@ -41,7 +42,7 @@ namespace SobakLab.PrefabOverrideGuard
 
         // Prefabs and scenes under Assets/, read-only ones included: they are scanned, then checked out or skipped
         // before anything is written. Packages/ is never searched.
-        public static IEnumerable<string> FindTargetAssetPaths() => AllAssetPaths();
+        internal static IEnumerable<string> FindTargetAssetPaths() => AllAssetPaths();
 
         static List<string> AllAssetPaths() =>
             AssetDatabase.FindAssets("t:Prefab", new[] { "Assets" })
@@ -64,7 +65,7 @@ namespace SobakLab.PrefabOverrideGuard
         internal static CleanupReport Apply(IEnumerable<string> paths, float? tolerance, Func<string, float, bool> progress) =>
             Process(paths, tolerance, true, progress);
 
-        public static CleanupResult Run(GuardSettings s, Func<bool> savePrompt, Func<CleanupReport, bool> confirm) =>
+        internal static CleanupResult Run(GuardSettings s, Func<bool> savePrompt, Func<CleanupReport, bool> confirm) =>
             Run(s, AllAssetPaths(), savePrompt, confirm);
 
         // Cleaned means Apply ran (possibly cancelled part way). scanCancel replaces the scan's progress bar.
@@ -153,6 +154,7 @@ namespace SobakLab.PrefabOverrideGuard
                 {
                     var path = list[i];
                     if (progress != null && progress(path, (float)i / list.Count)) break;
+                    if (!MayHoldInstances(path)) continue;
                     int n;
                     try
                     {
@@ -232,6 +234,12 @@ namespace SobakLab.PrefabOverrideGuard
             }
             EditorSceneManager.RestoreSceneManagerSetup(saved);
         }
+
+        // An asset can hold a prefab instance only if it depends directly on a prefab or a model (a variant depends
+        // on its base). Reading dependencies is far cheaper than opening a scene or loading prefab contents.
+        static bool MayHoldInstances(string path) =>
+            AssetDatabase.GetDependencies(path, false)
+                .Any(d => d != path && AssetDatabase.GetMainAssetTypeAtPath(d) == typeof(GameObject));
 
         static bool IsScene(string path) => path.EndsWith(".unity", StringComparison.OrdinalIgnoreCase);
     }
