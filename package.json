@@ -1,0 +1,14 @@
+{
+  "name": "com.sobaklab.prefab-override-guard",
+  "displayName": "Prefab Override Guard",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Detects and reverts accidental prefab instance overrides (position, rotation, scale) when objects are placed in the editor.",
+  "author": { "name": "Sobak Lab", "url": "https://github.com/sobaklab" },
+  "license": "MIT",
+  "keywords": ["prefab", "override", "editor"],
+  "repository": { "type": "git", "url": "https://github.com/sobaklab/prefab-override-guard.git" },
+  "documentationUrl": "https://github.com/sobaklab/prefab-override-guard/blob/main/README.md",
+  "changelogUrl": "https://github.com/sobaklab/prefab-override-guard/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/sobaklab/prefab-override-guard/blob/main/LICENSE"
+}

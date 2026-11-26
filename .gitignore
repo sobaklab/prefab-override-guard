@@ -1,0 +1,4 @@
+# Unity package: .meta files are tracked on purpose.
+.vs/
+*.csproj
+*.sln

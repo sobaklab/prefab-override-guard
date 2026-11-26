@@ -1,0 +1,10 @@
+{
+  "name": "SobakLab.PrefabOverrideGuard.Editor",
+  "rootNamespace": "SobakLab.PrefabOverrideGuard",
+  "references": [],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "autoReferenced": true
+}
