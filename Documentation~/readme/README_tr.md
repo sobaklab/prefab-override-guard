@@ -47,7 +47,7 @@ Prefab Override Guard, bir örnek yerleştirilir yerleştirilmez bu otomatik ove
    ```
 
 3. Hepsi bu: koruma varsayılan olarak açıktır. Bir prefab'ı sahneye ya da bir prefab'ın içine sürükleyin; kök Transform'unda hiç override olmayacaktır.
-4. İsteğe bağlı: neyin işleneceğini değiştirmek için **Tools > Prefab Override Guard**'ı açın ve mevcut bir projeyi düzene sokmak için **Clean Up Redundant Overrides**'ı bir kez çalıştırın.
+4. İsteğe bağlı: neyin işleneceğini değiştirmek için **Tools > Prefab Override Guard > Settings**'ı açın ve mevcut bir projeyi düzene sokmak için **Clean Up Redundant Overrides**'ı bir kez çalıştırın.
 
 Unity 2022.3 veya üstü gerekir. Yalnızca Editor'de çalışır; build'lerinize hiçbir şey eklenmez.
 
@@ -81,7 +81,7 @@ Unity 2022.3 veya üstü gerekir. Yalnızca Editor'de çalışır; build'leriniz
 
 ## Ayarlar
 
-**Tools > Prefab Override Guard**'ı açın. Değişiklikler anında kaydedilir.
+**Tools > Prefab Override Guard > Settings**'ı açın. Değişiklikler anında kaydedilir.
 
 | Ayar | Varsayılan | Açıklama |
 |---------|---------|-------------|

@@ -46,7 +46,7 @@ Prefab Override Guard usuwa te automatyczne nadpisania zaraz po umieszczeniu ins
    ```
 
 3. To wszystko: ochrona jest domyślnie włączona. Przeciągnij prefab na scenę lub do prefaba, a jego korzeń Transform nie będzie miał nadpisań.
-4. Opcjonalnie: otwórz **Tools > Prefab Override Guard**, aby zmienić zakres obsługi, i raz uruchom **Clean Up Redundant Overrides**, aby uporządkować istniejący projekt.
+4. Opcjonalnie: otwórz **Tools > Prefab Override Guard > Settings**, aby zmienić zakres obsługi, i raz uruchom **Clean Up Redundant Overrides**, aby uporządkować istniejący projekt.
 
 Wymaga Unity 2022.3 lub nowszego. Tylko edytor; nic nie trafia do Twoich buildów.
 
@@ -77,7 +77,7 @@ Wymaga Unity 2022.3 lub nowszego. Tylko edytor; nic nie trafia do Twoich buildó
 <a id="settings"></a>
 ## Ustawienia
 
-Otwórz **Tools > Prefab Override Guard**. Zmiany są zapisywane natychmiast.
+Otwórz **Tools > Prefab Override Guard > Settings**. Zmiany są zapisywane natychmiast.
 
 | Ustawienie | Domyślnie | Opis |
 |------------|-----------|------|

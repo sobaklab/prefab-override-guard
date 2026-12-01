@@ -11,7 +11,7 @@ namespace SobakLab.PrefabOverrideGuard
         const string Title = Product.Name;
         const string RepoUrl = "https://github.com/sobaklab/prefab-override-guard";
 
-        [MenuItem("Tools/Prefab Override Guard")]
+        [MenuItem("Tools/Prefab Override Guard/Settings", false, 0)]
         static void Open()
         {
             var w = GetWindow<PrefabOverrideGuardWindow>(Title);

@@ -46,7 +46,7 @@ Prefab Override Guard menghapus override otomatis itu begitu instance ditempatka
    ```
 
 3. Selesai: guard aktif secara default. Seret prefab ke scene atau ke prefab lain, dan Transform root-nya tidak memiliki override.
-4. Opsional: buka **Tools > Prefab Override Guard** untuk mengubah apa saja yang ditangani, dan jalankan **Clean Up Redundant Overrides** sekali untuk merapikan proyek yang sudah ada.
+4. Opsional: buka **Tools > Prefab Override Guard > Settings** untuk mengubah apa saja yang ditangani, dan jalankan **Clean Up Redundant Overrides** sekali untuk merapikan proyek yang sudah ada.
 
 Membutuhkan Unity 2022.3 atau lebih baru. Hanya untuk Editor; tidak ada yang ditambahkan ke build Anda.
 
@@ -77,7 +77,7 @@ Membutuhkan Unity 2022.3 atau lebih baru. Hanya untuk Editor; tidak ada yang dit
 <a id="settings"></a>
 ## Pengaturan
 
-Buka **Tools > Prefab Override Guard**. Perubahan langsung disimpan.
+Buka **Tools > Prefab Override Guard > Settings**. Perubahan langsung disimpan.
 
 | Pengaturan | Default | Deskripsi |
 |---------|---------|-------------|

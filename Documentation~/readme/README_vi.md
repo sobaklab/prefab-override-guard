@@ -47,7 +47,7 @@ Prefab Override Guard gỡ các override tự động đó ngay khi một instan
    ```
 
 3. Xong: tính năng bảo vệ được bật sẵn theo mặc định. Kéo một prefab vào scene hoặc vào một prefab, và Transform gốc của nó sẽ không có override nào.
-4. Tùy chọn: mở **Tools > Prefab Override Guard** để thay đổi những gì được xử lý, và chạy **Clean Up Redundant Overrides** một lần để dọn dẹp dự án hiện có.
+4. Tùy chọn: mở **Tools > Prefab Override Guard > Settings** để thay đổi những gì được xử lý, và chạy **Clean Up Redundant Overrides** một lần để dọn dẹp dự án hiện có.
 
 Yêu cầu Unity 2022.3 trở lên. Chỉ dùng trong Editor; không có gì được thêm vào bản build của bạn.
 
@@ -81,7 +81,7 @@ Yêu cầu Unity 2022.3 trở lên. Chỉ dùng trong Editor; không có gì đ�
 
 ## Cài đặt
 
-Mở **Tools > Prefab Override Guard**. Thay đổi được lưu ngay lập tức.
+Mở **Tools > Prefab Override Guard > Settings**. Thay đổi được lưu ngay lập tức.
 
 | Cài đặt | Mặc định | Mô tả |
 |---------|---------|-------------|

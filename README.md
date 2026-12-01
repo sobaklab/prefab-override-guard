@@ -45,9 +45,26 @@ Prefab Override Guard removes those automatic overrides as soon as an instance i
    ```
 
 3. That's it: the guard is on by default. Drag a prefab into a scene or a prefab and its root Transform has no overrides.
-4. Optional: open **Tools > Prefab Override Guard** to change what is handled, and run **Clean Up Redundant Overrides** once to tidy up an existing project.
+4. Optional: open **Tools > Prefab Override Guard > Settings** to change what is handled, and run **Clean Up Redundant Overrides** once to tidy up an existing project.
 
 Requires Unity 2022.3 or later. Editor only; nothing is added to your builds.
+
+### Install with an AI agent
+
+Using Claude Code, Codex, Cursor or another coding agent? Paste this into it:
+
+```text
+Add the Unity package Prefab Override Guard to this project.
+In Packages/manifest.json, add this entry to "dependencies":
+"com.sobaklab.prefab-override-guard": "https://github.com/sobaklab/prefab-override-guard.git"
+Settings are in ProjectSettings/Packages/com.sobaklab.prefab-override-guard/Settings.json
+(keys: Enabled, Drag, Script, DuplicatePaste, Reparent, NoNameNumbers, UseTolerance, Tolerance).
+The open editor reloads that file automatically when it changes.
+For automation without dialogs, use the menu items under Tools > Prefab Override Guard
+(Enable Guard, Disable Guard, Count Redundant Overrides, Clean Up Redundant Overrides (No Dialog))
+or call SobakLab.PrefabOverrideGuard.PrefabOverrideGuardCommands.SetEnabled(bool) and
+CleanUpRedundantOverrides(bool apply) from editor code.
+```
 
 ## Features
 
@@ -73,7 +90,7 @@ Requires Unity 2022.3 or later. Editor only; nothing is added to your builds.
 
 ## Settings
 
-Open **Tools > Prefab Override Guard**. Changes are saved immediately.
+Open **Tools > Prefab Override Guard > Settings**. Changes are saved immediately.
 
 | Setting | Default | Description |
 |---------|---------|-------------|

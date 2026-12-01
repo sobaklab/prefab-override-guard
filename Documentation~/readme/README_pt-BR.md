@@ -46,7 +46,7 @@ O Prefab Override Guard remove essas sobrescritas automáticas assim que a inst�
    ```
 
 3. Pronto: a proteção vem ativada por padrão. Arraste um prefab para uma cena ou para um prefab e o Transform da raiz dele não terá sobrescritas.
-4. Opcional: abra **Tools > Prefab Override Guard** para mudar o que é tratado e execute **Clean Up Redundant Overrides** uma vez para arrumar um projeto existente.
+4. Opcional: abra **Tools > Prefab Override Guard > Settings** para mudar o que é tratado e execute **Clean Up Redundant Overrides** uma vez para arrumar um projeto existente.
 
 Requer Unity 2022.3 ou superior. Somente no Editor; nada é adicionado às suas builds.
 
@@ -77,7 +77,7 @@ Requer Unity 2022.3 ou superior. Somente no Editor; nada é adicionado às suas 
 <a id="settings"></a>
 ## Configurações
 
-Abra **Tools > Prefab Override Guard**. As alterações são salvas imediatamente.
+Abra **Tools > Prefab Override Guard > Settings**. As alterações são salvas imediatamente.
 
 | Configuração | Padrão | Descrição |
 |--------------|--------|-----------|

@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+- Dialog-free commands for automation and AI agents: menu items under `Tools/Prefab Override Guard/` (Enable Guard, Disable Guard, Count Redundant Overrides, Clean Up Redundant Overrides (No Dialog)) and the public `PrefabOverrideGuardCommands` class.
+- The settings window moved to `Tools/Prefab Override Guard/Settings`.
+- README: "Install with an AI agent" section with a prompt to paste into a coding agent.
+
 ## [0.1.0] - 2026-11-25
 
 - Reverts root Transform/RectTransform overrides when a prefab instance is placed by dragging from the Project window (all values) or created by an Undo-registered script (values equal to the prefab only).

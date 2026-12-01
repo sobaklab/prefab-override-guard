@@ -48,7 +48,7 @@ Prefab Override Guard این overrideهای خودکار را بلافاصله �
    ```
 
 3. همین: محافظ به‌طور پیش‌فرض روشن است. یک Prefab را به صحنه یا به یک Prefab بکشید و Transform ریشه‌ی آن هیچ override ای نخواهد داشت.
-4. اختیاری: **Tools > Prefab Override Guard** را باز کنید تا مشخص کنید چه چیزی مدیریت شود، و برای مرتب‌کردن یک پروژه‌ی موجود، یک‌بار **Clean Up Redundant Overrides** را اجرا کنید.
+4. اختیاری: **Tools > Prefab Override Guard > Settings** را باز کنید تا مشخص کنید چه چیزی مدیریت شود، و برای مرتب‌کردن یک پروژه‌ی موجود، یک‌بار **Clean Up Redundant Overrides** را اجرا کنید.
 
 به Unity 2022.3 یا جدیدتر نیاز دارد. فقط برای ادیتور است؛ چیزی به buildهای شما اضافه نمی‌شود.
 
@@ -79,7 +79,7 @@ Prefab Override Guard این overrideهای خودکار را بلافاصله �
 <a id="settings"></a>
 ## تنظیمات
 
-**Tools > Prefab Override Guard** را باز کنید. تغییرات بلافاصله ذخیره می‌شوند.
+**Tools > Prefab Override Guard > Settings** را باز کنید. تغییرات بلافاصله ذخیره می‌شوند.
 
 | تنظیم | پیش‌فرض | توضیح |
 |-------|---------|-------|

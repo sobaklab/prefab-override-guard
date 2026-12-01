@@ -46,7 +46,7 @@ Prefab Override Guard は、インスタンスが配置された時点でこう�
    ```
 
 3. これで完了です。ガードは最初から有効になっています。プレハブをシーンやプレハブにドラッグすると、ルートの Transform にオーバーライドが付きません。
-4. 任意: **Tools > Prefab Override Guard** を開いて処理の対象を変更できます。既存のプロジェクトを整理するには、**不要なオーバーライドのクリーンアップ (Clean Up Redundant Overrides)** を一度実行してください。
+4. 任意: **Tools > Prefab Override Guard > Settings** を開いて処理の対象を変更できます。既存のプロジェクトを整理するには、**不要なオーバーライドのクリーンアップ (Clean Up Redundant Overrides)** を一度実行してください。
 
 Unity 2022.3 以降が必要です。エディター専用で、ビルドには何も追加されません。
 
@@ -77,7 +77,7 @@ Unity 2022.3 以降が必要です。エディター専用で、ビルドには�
 <a id="settings"></a>
 ## 設定
 
-**Tools > Prefab Override Guard** を開きます。変更はすぐに保存されます。
+**Tools > Prefab Override Guard > Settings** を開きます。変更はすぐに保存されます。
 
 | 設定 | デフォルト | 説明 |
 |------|-----------|------|

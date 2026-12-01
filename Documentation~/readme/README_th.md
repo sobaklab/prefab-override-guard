@@ -47,7 +47,7 @@ Prefab Override Guard จะลบ override อัตโนมัติเหล
    ```
 
 3. เสร็จแล้ว: ระบบป้องกันเปิดอยู่โดยค่าเริ่มต้น ลาก prefab ลงใน scene หรือใน prefab แล้ว Transform ของ root จะไม่มี override
-4. ทางเลือก: เปิด **Tools > Prefab Override Guard** เพื่อเปลี่ยนสิ่งที่ระบบจัดการ และรัน **Clean Up Redundant Overrides** สักครั้งเพื่อจัดระเบียบโปรเจกต์ที่มีอยู่
+4. ทางเลือก: เปิด **Tools > Prefab Override Guard > Settings** เพื่อเปลี่ยนสิ่งที่ระบบจัดการ และรัน **Clean Up Redundant Overrides** สักครั้งเพื่อจัดระเบียบโปรเจกต์ที่มีอยู่
 
 ต้องใช้ Unity 2022.3 ขึ้นไป ทำงานเฉพาะใน Editor ไม่มีสิ่งใดถูกเพิ่มลงในบิลด์ของคุณ
 
@@ -81,7 +81,7 @@ Prefab Override Guard จะลบ override อัตโนมัติเหล
 
 ## การตั้งค่า
 
-เปิด **Tools > Prefab Override Guard** การเปลี่ยนแปลงจะถูกบันทึกทันที
+เปิด **Tools > Prefab Override Guard > Settings** การเปลี่ยนแปลงจะถูกบันทึกทันที
 
 | การตั้งค่า | ค่าเริ่มต้น | คำอธิบาย |
 |---------|---------|-------------|

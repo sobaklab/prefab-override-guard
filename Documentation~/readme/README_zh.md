@@ -46,7 +46,7 @@ Prefab Override Guard 会在实例被放置的瞬间移除这些自动产生的�
    ```
 
 3. 完成：守卫默认已开启。把预制体拖进场景或预制体后，它的根 Transform 不会带有任何覆盖。
-4. 可选：打开 **Tools > Prefab Override Guard** 调整要处理的操作，并运行一次 **清理多余的覆盖 (Clean Up Redundant Overrides)** 来整理现有项目。
+4. 可选：打开 **Tools > Prefab Override Guard > Settings** 调整要处理的操作，并运行一次 **清理多余的覆盖 (Clean Up Redundant Overrides)** 来整理现有项目。
 
 需要 Unity 2022.3 或更高版本。仅限 Editor，不会向你的构建中添加任何内容。
 
@@ -77,7 +77,7 @@ Prefab Override Guard 会在实例被放置的瞬间移除这些自动产生的�
 <a id="settings"></a>
 ## 设置
 
-打开 **Tools > Prefab Override Guard**。更改会立即保存。
+打开 **Tools > Prefab Override Guard > Settings**。更改会立即保存。
 
 | 设置项 | 默认值 | 说明 |
 |--------|--------|------|

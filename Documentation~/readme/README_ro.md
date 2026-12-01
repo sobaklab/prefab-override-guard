@@ -46,7 +46,7 @@ Prefab Override Guard elimină aceste suprascrieri automate imediat ce o instan�
    ```
 
 3. Atât: protecția este activată implicit. Trage un prefab într-o scenă sau într-un prefab, iar Transform-ul rădăcinii nu are suprascrieri.
-4. Opțional: deschide **Tools > Prefab Override Guard** pentru a schimba ce este tratat și rulează o dată **Clean Up Redundant Overrides** pentru a pune ordine într-un proiect existent.
+4. Opțional: deschide **Tools > Prefab Override Guard > Settings** pentru a schimba ce este tratat și rulează o dată **Clean Up Redundant Overrides** pentru a pune ordine într-un proiect existent.
 
 Necesită Unity 2022.3 sau mai nou. Doar pentru Editor; nu se adaugă nimic în build-urile tale.
 
@@ -77,7 +77,7 @@ Necesită Unity 2022.3 sau mai nou. Doar pentru Editor; nu se adaugă nimic în 
 <a id="settings"></a>
 ## Setări
 
-Deschide **Tools > Prefab Override Guard**. Modificările se salvează imediat.
+Deschide **Tools > Prefab Override Guard > Settings**. Modificările se salvează imediat.
 
 | Setare | Implicit | Descriere |
 |--------|----------|-----------|

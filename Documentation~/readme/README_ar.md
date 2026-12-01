@@ -48,7 +48,7 @@
    ```
 
 3. هذا كل شيء: الحماية مفعّلة افتراضيًا. اسحب Prefab إلى مشهد أو إلى Prefab آخر، ولن يكون لـ Transform الجذر أي تجاوزات.
-4. اختياري: افتح **Tools > Prefab Override Guard** لتغيير ما تتم معالجته، ونفّذ **Clean Up Redundant Overrides** مرة واحدة لترتيب مشروع قائم.
+4. اختياري: افتح **Tools > Prefab Override Guard > Settings** لتغيير ما تتم معالجته، ونفّذ **Clean Up Redundant Overrides** مرة واحدة لترتيب مشروع قائم.
 
 يتطلب Unity 2022.3 أو أحدث. للمحرر فقط؛ لا يُضاف شيء إلى البناءات (builds) الخاصة بك.
 
@@ -79,7 +79,7 @@
 <a id="settings"></a>
 ## الإعدادات
 
-افتح **Tools > Prefab Override Guard**. تُحفظ التغييرات فورًا.
+افتح **Tools > Prefab Override Guard > Settings**. تُحفظ التغييرات فورًا.
 
 | الإعداد | الافتراضي | الوصف |
 |---------|-----------|-------|

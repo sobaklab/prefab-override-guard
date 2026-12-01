@@ -46,9 +46,26 @@ Prefab Override Guard는 인스턴스가 배치되는 즉시 이런 자동 오�
    ```
 
 3. 이게 전부입니다. 가드는 기본으로 켜져 있습니다. 프리팹을 씬이나 프리팹에 드래그하면 루트 Transform에 오버라이드가 생기지 않습니다.
-4. 선택 사항: **Tools > Prefab Override Guard**를 열어 처리 대상을 바꾸고, 기존 프로젝트를 정리하려면 **불필요한 오버라이드 정리 (Clean Up Redundant Overrides)**를 한 번 실행하세요.
+4. 선택 사항: **Tools > Prefab Override Guard > Settings**를 열어 처리 대상을 바꾸고, 기존 프로젝트를 정리하려면 **불필요한 오버라이드 정리 (Clean Up Redundant Overrides)**를 한 번 실행하세요.
 
 Unity 2022.3 이상이 필요합니다. 에디터 전용이며 빌드에는 아무것도 추가되지 않습니다.
+
+### AI 에이전트로 설치하기
+
+Claude Code, Codex, Cursor 같은 코딩 에이전트를 사용한다면 아래 내용을 그대로 붙여넣으세요.
+
+```text
+이 프로젝트에 Unity 패키지 Prefab Override Guard를 추가해 줘.
+Packages/manifest.json의 "dependencies"에 다음 항목을 추가하면 돼:
+"com.sobaklab.prefab-override-guard": "https://github.com/sobaklab/prefab-override-guard.git"
+설정은 ProjectSettings/Packages/com.sobaklab.prefab-override-guard/Settings.json에 있어
+(키: Enabled, Drag, Script, DuplicatePaste, Reparent, NoNameNumbers, UseTolerance, Tolerance).
+열려 있는 에디터는 이 파일이 바뀌면 자동으로 다시 불러와.
+다이얼로그 없이 자동화하려면 Tools > Prefab Override Guard 아래의 메뉴 항목
+(Enable Guard, Disable Guard, Count Redundant Overrides, Clean Up Redundant Overrides (No Dialog))을 실행하거나,
+에디터 코드에서 SobakLab.PrefabOverrideGuard.PrefabOverrideGuardCommands.SetEnabled(bool)과
+CleanUpRedundantOverrides(bool apply)를 호출하면 돼.
+```
 
 <a id="features"></a>
 ## 기능
@@ -77,7 +94,7 @@ Unity 2022.3 이상이 필요합니다. 에디터 전용이며 빌드에는 아�
 <a id="settings"></a>
 ## 설정
 
-**Tools > Prefab Override Guard**를 엽니다. 변경 사항은 즉시 저장됩니다.
+**Tools > Prefab Override Guard > Settings**를 엽니다. 변경 사항은 즉시 저장됩니다.
 
 | 설정 | 기본값 | 설명 |
 |------|--------|------|

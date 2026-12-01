@@ -46,7 +46,7 @@ Prefab Override Guard supprime ces overrides automatiques dès qu'une instance e
    ```
 
 3. C'est tout : le guard est activé par défaut. Faites glisser un prefab dans une scène ou dans un prefab, et son Transform racine n'a aucun override.
-4. Facultatif : ouvrez **Tools > Prefab Override Guard** pour choisir les actions prises en charge, et lancez **Clean Up Redundant Overrides** une fois pour nettoyer un projet existant.
+4. Facultatif : ouvrez **Tools > Prefab Override Guard > Settings** pour choisir les actions prises en charge, et lancez **Clean Up Redundant Overrides** une fois pour nettoyer un projet existant.
 
 Nécessite Unity 2022.3 ou plus récent. Uniquement dans l'éditeur ; rien n'est ajouté à vos builds.
 
@@ -77,7 +77,7 @@ Nécessite Unity 2022.3 ou plus récent. Uniquement dans l'éditeur ; rien n'est
 <a id="settings"></a>
 ## Paramètres
 
-Ouvrez **Tools > Prefab Override Guard**. Les modifications sont enregistrées immédiatement.
+Ouvrez **Tools > Prefab Override Guard > Settings**. Les modifications sont enregistrées immédiatement.
 
 | Paramètre | Par défaut | Description |
 |-----------|------------|-------------|

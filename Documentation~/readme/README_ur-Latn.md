@@ -46,7 +46,7 @@ Prefab Override Guard instance place hote hi in khud-kaar overrides ko hata deta
    ```
 
 3. Bas: guard pehle se on hota hai. Kisi prefab ko scene ya prefab mein drag karein aur uske root Transform par koi override nahi hoga.
-4. Ikhtiyari: kya handle hoga ye badalne ke liye **Tools > Prefab Override Guard** kholein, aur maujooda project ko saaf karne ke liye ek baar **Clean Up Redundant Overrides** chalayein.
+4. Ikhtiyari: kya handle hoga ye badalne ke liye **Tools > Prefab Override Guard > Settings** kholein, aur maujooda project ko saaf karne ke liye ek baar **Clean Up Redundant Overrides** chalayein.
 
 Unity 2022.3 ya naya version darkar hai. Sirf Editor ke liye; aapki builds mein kuch shamil nahi hota.
 
@@ -77,7 +77,7 @@ Unity 2022.3 ya naya version darkar hai. Sirf Editor ke liye; aapki builds mein 
 <a id="settings"></a>
 ## Settings
 
-**Tools > Prefab Override Guard** kholein. Tabdeeliyan foran save ho jati hain.
+**Tools > Prefab Override Guard > Settings** kholein. Tabdeeliyan foran save ho jati hain.
 
 | Setting | Default | Tafseel |
 |---------|---------|---------|
